@@ -1,0 +1,16 @@
+ARG,total_reads,class
+bla_TEM,1069,Beta-lactam
+aac(6')-Ib,930,Aminoglycoside
+sul2,707,Sulfonamide
+vanA,688,Vancomycin
+mefA,511,Macrolide (efflux)
+vanB,496,Vancomycin
+tetO,363,Tetracycline
+bla_OXA,360,Beta-lactam (carbapenemase)
+ermB,333,Macrolide (MLSB)
+aadA,290,Aminoglycoside
+sul1,258,Sulfonamide
+bla_CTX-M,185,Beta-lactam (ESBL)
+mcr-1,167,Colistin
+qnrA,99,Fluoroquinolone
+bla_KPC,31,Carbapenem

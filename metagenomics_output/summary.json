@@ -1,0 +1,24 @@
+{
+  "condition": "IBD",
+  "n_samples": 30,
+  "n_taxa": 80,
+  "alpha_shannon_mean": 3.292,
+  "alpha_chao1_mean": 80.0,
+  "permanova": {
+    "F_statistic": 0.4917,
+    "R_squared": 0.3296,
+    "p_value": 0.0,
+    "n_permutations": 999
+  },
+  "n_lefse_biomarkers": 7,
+  "n_network_edges": 14,
+  "dominant_phyla": {
+    "Bacteroidetes": 5,
+    "Firmicutes": 7,
+    "Actinobacteria": 1,
+    "Verrucomicrobia": 1,
+    "Euryarchaeota": 1,
+    "Proteobacteria": 1,
+    "Unknown": 4
+  }
+}

@@ -1,0 +1,15 @@
+taxon_a,taxon_b,correlation,interaction
+Ruminococcus_gnavus,Bacteroides_fragilis,0.6383,positive
+Ruminococcus_gnavus,Eubacterium_rectale,-0.7023,negative
+Ruminococcus_gnavus,Lachnospiraceae_NK4A136_group,-0.6823,negative
+Ruminococcus_gnavus,Akkermansia_muciniphila,-0.6449,negative
+Ruminococcus_gnavus,Escherichia_coli,0.5755,positive
+Bacteroides_fragilis,Eubacterium_rectale,-0.6707,negative
+Bacteroides_fragilis,Lachnospiraceae_NK4A136_group,-0.5662,negative
+Bacteroides_fragilis,Akkermansia_muciniphila,-0.5448,negative
+Eubacterium_rectale,Lachnospiraceae_NK4A136_group,0.7606,positive
+Eubacterium_rectale,Akkermansia_muciniphila,0.6859,positive
+Eubacterium_rectale,Escherichia_coli,-0.693,negative
+Lachnospiraceae_NK4A136_group,Akkermansia_muciniphila,0.7086,positive
+Lachnospiraceae_NK4A136_group,Escherichia_coli,-0.6107,negative
+Akkermansia_muciniphila,Escherichia_coli,-0.709,negative
